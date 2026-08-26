@@ -1,0 +1,28 @@
+.circle{
+    height: 50px;
+    width: 50px;
+    /* background-color: red; */
+    border-radius: 50%;
+    position: absolute;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden       ;
+    display: flex;
+    animation : grow 20s forwards;
+}
+
+@keyframes grow {
+    0%{
+ transform: scale(1);
+ opacity: 1;
+ font-size: 10px;
+ box-shadow: red 0 0 10px 5px   ;
+    }
+    
+    100%{
+transform: scale(3);
+ opacity: 0;
+ font-size: 15px;
+    /* box-shadow: red 0 0 50px 25px   ; */
+    }
+}
